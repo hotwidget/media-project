@@ -69,7 +69,7 @@ jobs:
 
           echo "SSM_COMMAND_ID=$COMMAND_ID" >> "$GITHUB_ENV"
 
-      # 5-3. EC2 배포 완료 대기
+      # 5-3. EC2 배포 완료 대기 *
       - name: Wait for deployment
         run: |
           for i in $(seq 1 120); do

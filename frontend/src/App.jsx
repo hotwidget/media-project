@@ -23,7 +23,7 @@ function App() {
         <div className="container">
 
             <header>
-                <h1>뉴미디어 콘텐츠 관리 서비스</h1>
+                <h1>뉴미디어 콘텐츠 관리 서비스(영)</h1>
                 <p>React + FastAPI + MariaDB</p>
             </header>
 

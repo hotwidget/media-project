@@ -30,6 +30,15 @@ jobs:
       # 4-1. GitHub 소스 코드 가져오기
       - name: Checkout source code
         uses: actions/checkout@v4
+      
+
+      # GitHub 고유 ID 확인 (추가)
+      - name: Check GitHub ID
+        run: |
+          echo "Owner ID: ${{ github.repository_owner_id }}"
+          echo "Repository ID: ${{ github.repository_id }}"
+          echo "Repository: ${{ github.repository }}"
+          echo "Branch: ${{ github.ref }}"
 
       # 4-2. AWS OIDC 인증
       - name: Configure AWS credentials

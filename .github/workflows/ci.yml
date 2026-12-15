@@ -1,6 +1,6 @@
 name: Service1 CI
 
-# 1. 실행 조건
+# 1. 실행 조건 *
 on:
   push:
     branches:
